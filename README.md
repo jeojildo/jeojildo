@@ -3,7 +3,7 @@
 **👋 Hi, I’m @Jeojildo**
 - 👀 I’m interested in web programming and data science
 <!--- 🌱 I’m currently learning computer science in PPGCC/PPGCOMP UFPA-->
-- 📫 How to reach me pjeojildo@gmail.com or jeojildo.pereira@icen.ufpa.br
+- 📫 How to reach me pjeojildo@gmail.com or jeojildo.pereira@icen.ufpa.br, <a href="https://www.jeojildo.github.io" target="_blank"> jeojildo.github.io </a>
 
 
 **Operating System**
